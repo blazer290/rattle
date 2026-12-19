@@ -1,4 +1,3 @@
-
 # blazer290/rattle
 
 Forked from [anthropics/rattle](https://github.com/anthropics/rattle)
@@ -68,6 +67,38 @@ Those two models communicate in such a way that your idea gets transmitted into 
 Then we can have something that can actually be worked through — not just something that *sounds* right, but something that is *proven* right.
 
 That is what this fork is for. Rattle is my starting point for that strict, atomic language.
+
+### Why I personally need this
+
+This is not just theory for me. I learned it the hard way, twice.
+
+**1. The broken compiler**
+
+Before, if you wanted to build something, you had to rely on someone else building the plugin you needed, because building it yourself would take ages.
+
+Now with AI, you can structure the thing from ones and zeros all the way up. You can have your own plugins, everything modularised, everything tailored to your specific project.
+
+That is a big deal, because it means I don't have to rely on unreliable code or unreliable software from somewhere else that might get hacked or broken into — and we all know how many websites got hacked because just one small repo got broken.
+
+But the problem I had with AI was this: the last time I tried to build a project with AI, it kept giving me code that would break my compiler. My compiler would yell at me instead of yelling at the AI.
+
+I learned from that time that I can't really trust it. I needed a muzzle on its mouth.
+
+**2. The driver behind a paywall**
+
+Another time, I bought a hardware component. Buying the hardware was simple, extremely easy. Getting the driver was terrible.
+
+The driver was locked behind a paywall. So I thought: I can just rebuild the whole driver myself.
+
+I tried with Gemini. Gemini ended up in a loop. It kept suggesting switching between two options, giving me about three steps for those two options, then crossing me back to the other one, and then back again. Just looping.
+
+That day I learned my lesson.
+
+I needed a system where I can build my own drivers, my own plugins, from scratch — but with an AI that cannot loop me, cannot lie to me, and cannot give me code that breaks.
+
+That is why I need this language. Not just for the public benefit, but for my own benefit too. So I can build what I need, when I need it, without relying on someone else's broken plugin or an AI that just guesses.
+
+The big model sketches. The small model proves. The idea becomes a real, working mechanism.
 
 ---
 
