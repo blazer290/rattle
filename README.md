@@ -1,3 +1,82 @@
+
+# blazer290/rattle
+
+Forked from [anthropics/rattle](https://github.com/anthropics/rattle)
+
+### Why this fork exists
+
+I had this idea about a month before Anthropic released Rattle.
+
+The problem with most AI models is that they will generate nonsense and not have a problem with it. They will confidently output code that looks right, but is wrong — and they won't know the difference.
+
+My idea was: instead of trying to fix the model, fix the language it writes in.
+
+Create a language that is coherent and provable — a restricted language where nonsense simply cannot run.
+
+If you give an AI model a language like that, you don't make the model useless. You make it more resourceful. Because now, instead of generating anything, it has to generate something solid and provable. The language forces it to be correct.
+
+I was thinking of using context-dependent languages — the kind of languages that are so strict they have almost zero room for nonsense. You cannot generate garbage in them, because the garbage refuses to compile, refuses to prove, refuses to work on its own.
+
+If you do that, the AI can still work, but it can only produce mechanisms that are actually provable.
+
+Rattle is the closest thing I have seen to that idea. Anthropic built the whole thing.
+
+So this fork is not just a copy. It is my starting point. I am using Rattle as a base to study how far they got with the idea, and to build my own version around it — a language where an AI model cannot generate nonsense, only provable, working code.
+
+### Why I didn't start earlier
+
+If I had the idea a month ago, why didn't I start?
+
+Because I'm a first-year student. I just finished my first semester at university.
+
+I didn't know where to start with the mathematical proof. I was still learning the maths that would be necessary to build this thing. It was a slow process, but I was getting there.
+
+I didn't start building yet, but I was still in the learning phase. I got stuck in the process, but I was working through it.
+
+Then Anthropic released Rattle, and I thought: if they released it, I don't have to start from zero anymore. Now I can actually start building, and start with something.
+
+I could have just let it rest on Anthropic's side. But then I realised two things:
+
+1. Anthropic said they are not maintaining it and not accepting contributions. So even if I have an idea, I can't really contribute to it there.
+
+2. Joining someone else's fork was good, but I wanted to re-establish the whole idea and rebrand it. Because what Anthropic did was part of my idea, but it wasn't the full thing.
+
+So I wanted to actually put the full thing into play.
+
+### The main belief behind this
+
+The big models — the big, cranky ones that can generate just about anything if you ask them about anything — they are very good for one thing: testing combinations.
+
+They are good for rough sketching. They can shoot off ideas, give you traces you would never have noticed if you looked yourself, and test out new ideas fast.
+
+But they are terrible at building.
+
+Because they will validate something which is entirely wrong, and do it confidently. They are good when you have an idea that has never really been thought of and you just need to put it in your own words. But they were designed to be more human — so they leak the machine part. They leak the part that is about following commands and executing them with precision.
+
+So the idea is not to throw those models away.
+
+The idea is to have two models that talk to each other:
+
+**1. The big model** — for sketching, brainstorming, exploring combinations, finding traces you missed.
+
+**2. A second, smaller model** — resourceful in a very minuscule, atomic language. A language so strict that it does not allow nonsense, but still usable if you use it in a resourceful way and recognise the pattern.
+
+The big model dreams up the idea. The small model builds it in the strict language, where nonsense refuses to run.
+
+Those two models communicate in such a way that your idea gets transmitted into a fully proven and thoroughly checked mechanism.
+
+Then we can have something that can actually be worked through — not just something that *sounds* right, but something that is *proven* right.
+
+That is what this fork is for. Rattle is my starting point for that strict, atomic language.
+
+---
+
+Original work by Anthropic, Apache 2.0. This fork is my exploration of that idea.
+
+
+
+
+
 # Rattle
 
 Research preview. Not maintained and not accepting contributions.
